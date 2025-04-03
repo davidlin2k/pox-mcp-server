@@ -1,5 +1,8 @@
 # POX MCP Server
 
+[![smithery badge](https://smithery.ai/badge/@davidlin2k/pox-mcp-server)](https://smithery.ai/server/@davidlin2k/pox-mcp-server)
+
+
 ## Overview
 A Model Context Protocol (MCP) server implementation that provides network control and management capabilities through the POX SDN controller. This server enables Python-based network programming, OpenFlow device management, and automated network analysis through POX's modular architecture. Perfect for educational environments, network prototyping, and SDN research.
 
@@ -78,6 +81,14 @@ The server offers five core tools:
    - Updates pox://network-config resource
 
 ## Usage with Claude Desktop
+
+### Installing via Smithery
+
+To install POX MCP Server for Claude Desktop automatically via [Smithery](https://smithery.ai/server/@davidlin2k/pox-mcp-server):
+
+```bash
+npx -y @smithery/cli install @davidlin2k/pox-mcp-server --client claude
+```
 
 ### uv
 
