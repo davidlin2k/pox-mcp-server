@@ -1,0 +1,30 @@
+# Smithery configuration file: https://smithery.ai/docs/config#smitheryyaml
+
+startCommand:
+  type: stdio
+  configSchema:
+    # JSON Schema defining the configuration options for the MCP.
+    type: object
+    properties:
+      poxServerUrl:
+        type: string
+        default: http://localhost:8000
+        description: URL for the POX server endpoint
+      loggingLevel:
+        type: string
+        default: INFO
+        description: Logging level for the MCP server (e.g., DEBUG, INFO)
+  commandFunction:
+    # A JS function that produces the CLI command based on the given config to start the MCP on stdio.
+    |-
+    (config) => ({
+      command: 'python',
+      args: ['src/mcp_server_pox/server.py'],
+      env: {
+        POX_SERVER_URL: config.poxServerUrl,
+        LOGGING_LEVEL: config.loggingLevel
+      }
+    })
+  exampleConfig:
+    poxServerUrl: http://localhost:8000
+    loggingLevel: DEBUG
