@@ -1,4 +1,5 @@
 # POX MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/davidlin2k/pox-mcp-server)](https://archestra.ai/mcp-catalog/davidlin2k__pox-mcp-server)
 
 ## Overview
 A Model Context Protocol (MCP) server implementation that provides network control and management capabilities through the POX SDN controller. This server enables Python-based network programming, OpenFlow device management, and automated network analysis through POX's modular architecture. Perfect for educational environments, network prototyping, and SDN research.
